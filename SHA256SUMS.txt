@@ -1,0 +1,2 @@
+bea2dc1e6cd07989e23608bbf0a123ae2d2e431e99145d533048b8386b48ca59  dist/csc-manager.exe
+7b7b004ce3a95503ebed09b61162b1263a4c669735ff62e6c4c9fca7cfb81b9d  samsung-csc-manager-src.tar.gz
